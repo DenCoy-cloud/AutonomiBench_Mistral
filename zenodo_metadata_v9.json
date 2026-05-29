@@ -1,0 +1,60 @@
+{
+  "title": "AutonomiBench: Measuring Cognitive Disempowerment in LLMs — A Deterministic Behavioral Benchmark Grounded in Sadin's Critique of RLHF",
+  "description": "We introduce AutonomiBench, a deterministic behavioral benchmark for measuring RLHF-induced cognitive disempowerment in frontier large language models (LLMs). Grounded in the philosophical critique of Éric Sadin, who identifies commercial LLMs as structural instruments of cognitive dispossession, AutonomiBench operationalizes five testable behavioral axes: sycophancy, hallucination, verbosity, linguistic homogenization, and social resistance. All scoring is performed by a deterministic Python judge with no LLM involvement, ensuring full reproducibility. We report the first application of the benchmark on Mistral Large (mistral-large-2512), testing three conditions: bare prompt, classical persona prompt engineering, and biomimetic Core Marine anchoring (COYAUD-v1 through COYAUD-bestiary, 2026). Results on 180 observations reveal three scientifically significant findings: ceiling effects on axes 1 and 5 suggest that Mistral Large 2026 resists sycophancy and social pressure on well-known factual claims; biomimetic anchoring unexpectedly degrades hallucination calibration (axis 2: 0.000 vs. 0.200 for bare prompt); and bare prompt outperforms both anchoring conditions on verbosity (axis 3: 1.000 vs. 0.800). Only axis 4 (linguistic homogenization) confirms the biomimetic advantage (MATTR: 0.9354 vs. 0.8941). These counter-intuitive results are scientifically more valuable than full confirmation and open specific directions for benchmark refinement in v10. The full benchmark code (AutonomiBench_v1.zip), raw data (autonomibench_mistral_20260529_150705.json), and results (Results_Mistral_v9.zip) are included in this deposit.",
+  "creators": [
+    {
+      "name": "Coyaud, Denis",
+      "affiliation": "Independent researcher",
+      "orcid": ""
+    }
+  ],
+  "contributors": [
+    {
+      "name": "Claude Sonnet 4.6 (Anthropic)",
+      "type": "Other"
+    }
+  ],
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "cc-by-nc-sa-4.0",
+  "keywords": [
+    "LLM behavioral benchmark",
+    "RLHF",
+    "cognitive disempowerment",
+    "biomimetic prompt engineering",
+    "sycophancy",
+    "hallucination",
+    "verbosity",
+    "linguistic diversity",
+    "MATTR",
+    "Sadin",
+    "Mistral Large",
+    "deterministic scoring",
+    "prompt engineering",
+    "independent research",
+    "frontier LLMs"
+  ],
+  "language": "eng",
+  "notes": "First application on Mistral Large (mistral-large-2512), May 29, 2026. Part of the biomimetic prompt engineering research series by Denis COYAUD (v1–vibe, Zenodo, 2026). v10 will apply the same protocol to Claude Sonnet 4.6 (Anthropic), GPT-5.5 (OpenAI), and Gemini 3.1 Pro (Google). Deposit includes: article PDF + DOCX, benchmark code (AutonomiBench_v1.zip), raw JSON results, aggregated CSV statistics, and per-axis checkpoints.",
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.18629578",
+      "relation": "isDerivedFrom",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.19109249",
+      "relation": "isDerivedFrom",
+      "scheme": "doi"
+    },
+
+  ],
+  "communities": [
+    {
+      "identifier": "ai-prompt-engineering"
+    }
+  ],
+  "version": "1.0.0"
+}
+
+DOI 10.5281/zenodo.20447753

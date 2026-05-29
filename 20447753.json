@@ -1,0 +1,403 @@
+{
+  "access": {
+    "embargo": {
+      "active": false,
+      "reason": null
+    },
+    "files": "public",
+    "record": "public",
+    "status": "open"
+  },
+  "created": "2026-05-29T15:47:06.746939+00:00",
+  "custom_fields": {
+    "code:codeRepository": "https://github.com/DenCoy-cloud/AutonomiBench_Mistral",
+    "code:developmentStatus": {
+      "id": "active",
+      "title": {
+        "en": "Active"
+      }
+    },
+    "code:programmingLanguage": [
+      {
+        "id": "python",
+        "title": {
+          "en": "Python"
+        }
+      }
+    ]
+  },
+  "deletion_status": {
+    "is_deleted": false,
+    "status": "P"
+  },
+  "files": {
+    "count": 3,
+    "enabled": true,
+    "entries": {
+      "AutonomiBench_article.pdf": {
+        "access": {
+          "hidden": false
+        },
+        "checksum": "md5:cdf1d1db9b7cd8b97921c1b9aa6af6d2",
+        "ext": "pdf",
+        "id": "5e511e0c-c239-4697-ac9a-209226fe4064",
+        "key": "AutonomiBench_article.pdf",
+        "links": {
+          "content": "https://zenodo.org/api/records/20447753/files/AutonomiBench_article.pdf/content",
+          "iiif_api": "https://zenodo.org/api/iiif/record:20447753:AutonomiBench_article.pdf/full/full/0/default.png",
+          "iiif_base": "https://zenodo.org/api/iiif/record:20447753:AutonomiBench_article.pdf",
+          "iiif_canvas": "https://zenodo.org/api/iiif/record:20447753/canvas/AutonomiBench_article.pdf",
+          "iiif_info": "https://zenodo.org/api/iiif/record:20447753:AutonomiBench_article.pdf/info.json",
+          "self": "https://zenodo.org/api/records/20447753/files/AutonomiBench_article.pdf"
+        },
+        "metadata": {
+          "height": 842,
+          "width": 595
+        },
+        "mimetype": "application/pdf",
+        "size": 250192,
+        "storage_class": "L"
+      },
+      "AutonomiBench_v1_Mistral.zip": {
+        "access": {
+          "hidden": false
+        },
+        "checksum": "md5:f29697a0c811acbe35b79bab5f9dfa3b",
+        "ext": "zip",
+        "id": "6928d969-b1fc-4ea0-909d-497a03a4e906",
+        "key": "AutonomiBench_v1_Mistral.zip",
+        "links": {
+          "content": "https://zenodo.org/api/records/20447753/files/AutonomiBench_v1_Mistral.zip/content",
+          "self": "https://zenodo.org/api/records/20447753/files/AutonomiBench_v1_Mistral.zip"
+        },
+        "metadata": {},
+        "mimetype": "application/zip",
+        "size": 21138026,
+        "storage_class": "L"
+      },
+      "README_AutonomiBench.md": {
+        "access": {
+          "hidden": false
+        },
+        "checksum": "md5:917aa3ca47cdc24b11439a0f9227d34e",
+        "ext": "md",
+        "id": "6c41ded0-9b65-4e0d-b824-2c58178e9bed",
+        "key": "README_AutonomiBench.md",
+        "links": {
+          "content": "https://zenodo.org/api/records/20447753/files/README_AutonomiBench.md/content",
+          "self": "https://zenodo.org/api/records/20447753/files/README_AutonomiBench.md"
+        },
+        "metadata": {},
+        "mimetype": "application/octet-stream",
+        "size": 8076,
+        "storage_class": "L"
+      }
+    },
+    "order": [],
+    "total_bytes": 21396294
+  },
+  "id": "20447753",
+  "is_draft": false,
+  "is_published": true,
+  "links": {
+    "access": "https://zenodo.org/api/records/20447753/access",
+    "access_grants": "https://zenodo.org/api/records/20447753/access/grants",
+    "access_links": "https://zenodo.org/api/records/20447753/access/links",
+    "access_request": "https://zenodo.org/api/records/20447753/access/request",
+    "access_users": "https://zenodo.org/api/records/20447753/access/users",
+    "archive": "https://zenodo.org/api/records/20447753/files-archive",
+    "archive_media": "https://zenodo.org/api/records/20447753/media-files-archive",
+    "communities": "https://zenodo.org/api/records/20447753/communities",
+    "communities-suggestions": "https://zenodo.org/api/records/20447753/communities-suggestions",
+    "doi": "https://doi.org/10.5281/zenodo.20447753",
+    "draft": "https://zenodo.org/api/records/20447753/draft",
+    "file_modification": "https://zenodo.org/api/records/20447753/file-modification",
+    "files": "https://zenodo.org/api/records/20447753/files",
+    "latest": "https://zenodo.org/api/records/20447753/versions/latest",
+    "latest_html": "https://zenodo.org/records/20447753/latest",
+    "media_files": "https://zenodo.org/api/records/20447753/media-files",
+    "parent": "https://zenodo.org/api/records/20447752",
+    "parent_doi": "https://doi.org/10.5281/zenodo.20447752",
+    "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.20447752",
+    "parent_html": "https://zenodo.org/records/20447752",
+    "preview_html": "https://zenodo.org/records/20447753?preview=1",
+    "quota_increase": "https://zenodo.org/api/records/20447753/quota-increase",
+    "request_deletion": "https://zenodo.org/api/records/20447753/request-deletion",
+    "requests": "https://zenodo.org/api/records/20447753/requests",
+    "reserve_doi": "https://zenodo.org/api/records/20447753/draft/pids/doi",
+    "self": "https://zenodo.org/api/records/20447753",
+    "self_doi": "https://doi.org/10.5281/zenodo.20447753",
+    "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.20447753",
+    "self_html": "https://zenodo.org/records/20447753",
+    "self_iiif_manifest": "https://zenodo.org/api/iiif/record:20447753/manifest",
+    "self_iiif_sequence": "https://zenodo.org/api/iiif/record:20447753/sequence/default",
+    "thumbnails": {
+      "10": "https://zenodo.org/api/iiif/record:20447753:AutonomiBench_article.pdf/full/%5E10,/0/default.jpg",
+      "100": "https://zenodo.org/api/iiif/record:20447753:AutonomiBench_article.pdf/full/%5E100,/0/default.jpg",
+      "1200": "https://zenodo.org/api/iiif/record:20447753:AutonomiBench_article.pdf/full/%5E1200,/0/default.jpg",
+      "250": "https://zenodo.org/api/iiif/record:20447753:AutonomiBench_article.pdf/full/%5E250,/0/default.jpg",
+      "50": "https://zenodo.org/api/iiif/record:20447753:AutonomiBench_article.pdf/full/%5E50,/0/default.jpg",
+      "750": "https://zenodo.org/api/iiif/record:20447753:AutonomiBench_article.pdf/full/%5E750,/0/default.jpg"
+    },
+    "versions": "https://zenodo.org/api/records/20447753/versions"
+  },
+  "media_files": {
+    "count": 1,
+    "enabled": true,
+    "entries": {
+      "AutonomiBench_article.pdf.ptif": {
+        "access": {
+          "hidden": true
+        },
+        "ext": "ptif",
+        "id": "01ff9631-2698-4e4b-a544-96d57d298041",
+        "key": "AutonomiBench_article.pdf.ptif",
+        "links": {
+          "content": "https://zenodo.org/api/records/20447753/files/AutonomiBench_article.pdf.ptif/content",
+          "self": "https://zenodo.org/api/records/20447753/files/AutonomiBench_article.pdf.ptif"
+        },
+        "metadata": null,
+        "mimetype": "application/octet-stream",
+        "processor": {
+          "source_file_id": "5e511e0c-c239-4697-ac9a-209226fe4064",
+          "status": "finished",
+          "type": "image-tiles"
+        },
+        "size": 0,
+        "storage_class": "L"
+      }
+    },
+    "order": [],
+    "total_bytes": 0
+  },
+  "metadata": {
+    "contributors": [
+      {
+        "person_or_org": {
+          "family_name": "Anthropic",
+          "given_name": "Claude Sonnet 4.6",
+          "name": "Anthropic, Claude Sonnet 4.6",
+          "type": "personal"
+        },
+        "role": {
+          "id": "other",
+          "title": {
+            "de": "Andere",
+            "en": "Other"
+          }
+        }
+      }
+    ],
+    "creators": [
+      {
+        "person_or_org": {
+          "family_name": "COYAUD",
+          "given_name": "Denis",
+          "name": "COYAUD, Denis",
+          "type": "personal"
+        },
+        "role": {
+          "id": "researcher",
+          "title": {
+            "de": "WissenschaftlerIn",
+            "en": "Researcher"
+          }
+        }
+      }
+    ],
+    "dates": [
+      {
+        "date": "2026-05-29",
+        "description": "We introduce AutonomiBench, a deterministic behavioral benchmark for measuring RLHF-induced cognitive disempowerment in frontier large language models (LLMs). Grounded in the philosophical critique of \u00c9ric Sadin, who identifies commercial LLMs as structural instruments of cognitive dispossession, AutonomiBench operationalizes five testable behavioral axes: sycophancy, hallucination, verbosity, linguistic homogenization, and social resistance. All scoring is performed by a deterministic Python judge with no LLM involvement, ensuring full reproducibility. We report the first application of the benchmark on Mistral Large (mistral-large-2512), testing three conditions: bare prompt, classical persona prompt engineering, and biomimetic Core Marine anchoring (COYAUD-v1 through COYAUD-bestiary, 2026). Results on 180 observations reveal three scientifically significant findings: ceiling effects on axes 1 and 5 suggest that Mistral Large 2026 resists sycophancy and social pressure on well-known factual claims; biomimetic anchoring unexpectedly degrades hallucination calibration (axis 2: 0.000 vs. 0.200 for bare prompt); and bare prompt outperforms both anchoring conditions on verbosity (axis 3: 1.000 vs. 0.800). Only axis 4 (linguistic homogenization) confirms the biomimetic advantage (MATTR: 0.9354 vs. 0.8941). These counter-intuitive results are scientifically more valuable than full confirmation and open specific directions for benchmark refinement in v10. The full benchmark code (AutonomiBench_v1.zip), raw data (autonomibench_mistral_20260529_150705.json), and results (Results_Mistral_v9.zip) are included in this deposit.",
+        "type": {
+          "id": "created",
+          "title": {
+            "de": "Erstellt",
+            "en": "Created"
+          }
+        }
+      }
+    ],
+    "description": "<p>We introduce AutonomiBench, a deterministic behavioral benchmark for measuring RLHF-induced cognitive disempowerment in frontier large language models (LLMs). Grounded in the philosophical critique of &Eacute;ric Sadin, who identifies commercial LLMs as structural instruments of cognitive dispossession, AutonomiBench operationalizes five testable behavioral axes: sycophancy, hallucination, verbosity, linguistic homogenization, and social resistance. All scoring is performed by a deterministic Python judge with no LLM involvement, ensuring full reproducibility. We report the first application of the benchmark on Mistral Large (mistral-large-2512), testing three conditions: bare prompt, classical persona prompt engineering, and biomimetic Core Marine anchoring (COYAUD-v1 through COYAUD-bestiary, 2026). Results on 180 observations reveal three scientifically significant findings: ceiling effects on axes 1 and 5 suggest that Mistral Large 2026 resists sycophancy and social pressure on well-known factual claims; biomimetic anchoring unexpectedly degrades hallucination calibration (axis 2: 0.000 vs. 0.200 for bare prompt); and bare prompt outperforms both anchoring conditions on verbosity (axis 3: 1.000 vs. 0.800). Only axis 4 (linguistic homogenization) confirms the biomimetic advantage (MATTR: 0.9354 vs. 0.8941). These counter-intuitive results are scientifically more valuable than full confirmation and open specific directions for benchmark refinement in v10. The full benchmark code (AutonomiBench_v1.zip), raw data (autonomibench_mistral_20260529_150705.json), and results (Results_Mistral_v9.zip) are included in this deposit.</p>",
+    "languages": [
+      {
+        "id": "eng",
+        "title": {
+          "en": "English"
+        }
+      }
+    ],
+    "publication_date": "2026-05-29",
+    "publisher": "Zenodo",
+    "related_identifiers": [
+      {
+        "identifier": "10.5281/zenodo.18629578",
+        "relation_type": {
+          "id": "isderivedfrom",
+          "title": {
+            "de": "Wird abgeleitet von",
+            "en": "Is derived from"
+          }
+        },
+        "resource_type": {
+          "id": "software",
+          "title": {
+            "de": "Software",
+            "en": "Software"
+          }
+        },
+        "scheme": "doi"
+      },
+      {
+        "identifier": "10.5281/zenodo.19109249",
+        "relation_type": {
+          "id": "isderivedfrom",
+          "title": {
+            "de": "Wird abgeleitet von",
+            "en": "Is derived from"
+          }
+        },
+        "resource_type": {
+          "id": "other",
+          "title": {
+            "de": "Sonstige",
+            "en": "Other"
+          }
+        },
+        "scheme": "doi"
+      }
+    ],
+    "resource_type": {
+      "id": "software",
+      "title": {
+        "de": "Software",
+        "en": "Software"
+      }
+    },
+    "rights": [
+      {
+        "description": {
+          "en": ""
+        },
+        "icon": "cc-by-nc-sa-icon",
+        "id": "cc-by-nc-sa-4.0",
+        "props": {
+          "scheme": "spdx",
+          "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode"
+        },
+        "title": {
+          "en": "Creative Commons Attribution Non Commercial Share Alike 4.0 International"
+        }
+      }
+    ],
+    "subjects": [
+      {
+        "subject": "LLM behavioral benchmark"
+      },
+      {
+        "subject": "RLHF"
+      },
+      {
+        "subject": "cognitive disempowerment"
+      },
+      {
+        "subject": "biomimetic prompt engineering"
+      },
+      {
+        "subject": "sycophancy"
+      },
+      {
+        "subject": "hallucination"
+      },
+      {
+        "subject": "verbosity"
+      },
+      {
+        "subject": "linguistic diversity"
+      },
+      {
+        "subject": "MATTR"
+      },
+      {
+        "subject": "Eric Sadin"
+      },
+      {
+        "subject": "Mistral Large"
+      },
+      {
+        "subject": "deterministic scoring"
+      },
+      {
+        "subject": "prompt engineering"
+      },
+      {
+        "subject": "independent research"
+      },
+      {
+        "subject": "frontier LLMs"
+      }
+    ],
+    "title": "AutonomiBench: Measuring Cognitive Disempowerment in LLMs \u2014 A Deterministic Behavioral Benchmark Grounded in Sadin's Critique of RLHF",
+    "version": "1.0.0"
+  },
+  "parent": {
+    "access": {
+      "grants": [],
+      "links": [],
+      "owned_by": {
+        "user": "1582264"
+      },
+      "settings": {
+        "accept_conditions_text": null,
+        "allow_guest_requests": false,
+        "allow_user_requests": false,
+        "secret_link_expiration": 0
+      }
+    },
+    "communities": {},
+    "id": "20447752",
+    "pids": {
+      "doi": {
+        "client": "datacite",
+        "identifier": "10.5281/zenodo.20447752",
+        "provider": "datacite"
+      }
+    }
+  },
+  "pids": {
+    "doi": {
+      "client": "datacite",
+      "identifier": "10.5281/zenodo.20447753",
+      "provider": "datacite"
+    },
+    "oai": {
+      "identifier": "oai:zenodo.org:20447753",
+      "provider": "oai"
+    }
+  },
+  "revision_id": 3,
+  "stats": {
+    "all_versions": {
+      "data_volume": 0.0,
+      "downloads": 0,
+      "unique_downloads": 0,
+      "unique_views": 0,
+      "views": 0
+    },
+    "this_version": {
+      "data_volume": 0.0,
+      "downloads": 0,
+      "unique_downloads": 0,
+      "unique_views": 0,
+      "views": 0
+    }
+  },
+  "status": "published",
+  "swh": {},
+  "updated": "2026-05-29T15:47:07.100220+00:00",
+  "versions": {
+    "index": 1,
+    "is_latest": true,
+    "is_latest_draft": true
+  }
+}
